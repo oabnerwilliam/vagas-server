@@ -30,6 +30,6 @@ public class Vaga {
     @Column
     private Float salario;
 
-    @Column(nullable = false)
+    @Column(nullable = false, name = "dt_publicacao")
     private Date dtPublicacao;
 }
